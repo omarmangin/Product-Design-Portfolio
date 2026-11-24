@@ -63,7 +63,7 @@ export function VideoShowcaseSection({
         <div className="flex flex-wrap items-center justify-between gap-[12px]">
           <h2
             id={headingId}
-            className="font-display text-[32px] font-normal leading-[1.3] text-[#212529]"
+            className="font-display text-[32px] font-normal leading-[1.3] text-[var(--text-primary)]"
           >
             {section.heading}
           </h2>
