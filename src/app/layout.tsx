@@ -56,7 +56,18 @@ export function generateMetadata(): Metadata {
       follow: true,
     },
     icons: {
-      icon: "/assets/Brand/favicon.png",
+      icon: [
+        {
+          url: "/assets/Brand/favicon.png",
+          media: "(prefers-color-scheme: light)",
+          type: "image/png",
+        },
+        {
+          url: "/assets/Brand/favicon-dark.png",
+          media: "(prefers-color-scheme: dark)",
+          type: "image/png",
+        },
+      ],
       apple: "/assets/Brand/favicon.png",
     },
     openGraph: {
